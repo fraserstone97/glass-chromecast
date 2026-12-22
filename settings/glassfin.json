@@ -1,0 +1,17 @@
+{
+ "version": 41,
+ "preferences": "GjgIsOoBEJBOGIgnIBAwATgPSICAgOgHUAJYAmACegYIARABIAGAAYC6twOYAQGqAQIIAbABAcgBASINCBkg////////////ASqGASgBMAE6JggYEICE1////////wEYZCCAgID4//////8BKAI4MkgBWAhgBGhkQgYIARABIAFSJggYEICE1////////wEYZCCAgID4//////8BKAI4MkgBWAhgBGhkWh0IoPc2ELDqARgBIBAyBU1vdmllMgZTZXJpZXM4AWgBcgIQAXoDAAECMAE6QWh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvZGFtb250ZWNyZXMvV2hvbHBoaW4vcmVsZWFzZXMvbGF0ZXN0QAFSBQiAgIBkWAFiAwiIJ2oGCAEYASABcgYIASgBMAE=",
+ "values": {},
+ "sounds": false,
+ "homes": {},
+ "tables": {
+  "servers": [
+   {
+    "id": "@ID@",
+    "name": "@NAME@",
+    "url": "@URL@",
+    "version": "@VERSION@"
+   }
+  ]
+ }
+}
